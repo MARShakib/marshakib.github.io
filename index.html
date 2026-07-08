@@ -1,3 +1,218 @@
-<html>
-    <h1>This is my first draft 🤘 </h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md Ashikur Rahman — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/2352af08b9.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <img src="assets/profile3.jpg" alt="Md Ashikur Rahman" class="avatar">
+      <h1 class="name">Md Ashikur Rahman</h1>
+      <p class="tagline">MSc Applied Geoinformatics · Data &amp; GIS</p>
+
+      <div class="status">
+        <span class="dot"></span>
+        <span>Open to internships &amp; jobs</span>
+      </div>
+      <div class="clock" id="clock">— : — : —</div>
+    </div>
+
+    <nav class="nav">
+      <a href="#about" class="nav-link active" data-section="about"><span>01</span>About</a>
+      <a href="#education" class="nav-link" data-section="education"><span>02</span>Education</a>
+      <a href="#experience" class="nav-link" data-section="experience"><span>03</span>Experience</a>
+      <a href="#skills" class="nav-link" data-section="skills"><span>04</span>Skills</a>
+      <a href="#contact" class="nav-link" data-section="contact"><span>05</span>Contact</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <button class="cv-btn" id="downloadCvBtn">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v13m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+        Download CV (PDF)
+      </button>
+      <div class="social">
+        <a href="mailto:arshakib51@gmail.com">Email</a>
+        <a href="tel:+436601619453">Phone</a>
+        <!-- <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> -->
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <main class="content">
+
+    <section id="about" class="section">
+      <p class="eyebrow">// about</p>
+      <h2 class="section-title">Applied Geoinformatics student.</h2>
+      <p class="lead">
+        Motivated and adaptable international student pursuing a Master's in Applied
+        Geoinformatics at the University of Salzburg. Punctual, hardworking, and a
+        strong communicator, with an engineering background and growing data science
+        skills.
+      </p>
+    </section>
+
+    <section id="education" class="section">
+      <p class="eyebrow">// education</p>
+      <h2 class="section-title">Education &amp; training</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>MSc in Applied Geoinformatics</h3>
+          <span class="entry-date">2025 — Current</span>
+        </div>
+        <p class="entry-org">University of Salzburg · Salzburg, Austria</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>BSc in Petroleum and Mining Engineering</h3>
+          <span class="entry-date">2012 — 2017</span>
+        </div>
+        <p class="entry-org">Shahjalal University of Science and Technology · Sylhet, Bangladesh</p>
+        <p class="entry-desc">CGPA 3.06/4.00 · Thesis: underground coal gasification at
+          Khalaspir coal field.</p>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <p class="eyebrow">// experience</p>
+      <h2 class="section-title">Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Research Intern — AIMS Lab</h3>
+          <span class="entry-date">Aug — Dec 2023</span>
+        </div>
+        <p class="entry-desc">
+          Assisted with machine learning research: Python programming, data
+          preprocessing, model evaluation, and literature reviews on AI and computer
+          vision.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <p class="eyebrow">// skills</p>
+      <h2 class="section-title">Tools &amp; strengths</h2>
+
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>Programming</h4>
+          <ul>
+            <li>Python, C, Java, JavaScript</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h4>Data science</h4>
+          <ul>
+            <li>NumPy, Pandas, Scikit-learn</li>
+            <li>TensorFlow, Keras</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h4>Other tools</h4>
+          <ul>
+            <li>Excel, Power BI, PowerPoint</li>
+            <li>HTML, CSS, Bootstrap</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <p class="eyebrow">// contact</p>
+      <h2 class="section-title">Let's get in touch</h2>
+      <p class="lead">
+        Based in Salzburg, Austria — open to internships and jobs.
+      </p>
+      <a href="mailto:arshakib51@gmail.com" class="contact-link">arshakib51@gmail.com</a>
+      <div class="social social-inline">
+        <a href="tel:+436601619453">+43 660 161 9453</a>
+        <!-- <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> -->
+      </div>
+    </section>
+
+    <footer class="footer">
+      <!-- <span>© 2026 Md Ashikur Rahman. Built with plain HTML, CSS &amp; JavaScript.</span> -->
+      <p>
+        Copyright ©
+        <script>
+          document.write(new Date().getFullYear())
+        </script>
+        MARShakib
+      </p>
+      <a href="https://github.com/MARShakib" target="_blank">
+          <i class="fab fa-github"></i>
+      </a>
+    </footer>
+
+  </main>
+
+  <!-- ============ PRINT-ONLY CV (hidden on screen, shown when printing) ============ -->
+  <div id="cv-print">
+    <header class="cv-header">
+      <h1>Md Ashikur Rahman</h1>
+      <p>MSc Applied Geoinformatics — University of Salzburg, Austria</p>
+      <p>arshakib51@gmail.com · +43 660 161 9453 · Reichenhaller Strasse 13, 5020 Salzburg</p>
+    </header>
+
+    <section class="cv-section">
+      <h2>Summary</h2>
+      <p>Motivated and responsible international student pursuing a Master's degree in
+        Applied Geoinformatics at the University of Salzburg. Punctual, hardworking, and
+        adaptable, with strong communication skills built through years of tutoring
+        experience.</p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <div class="cv-entry">
+        <div class="cv-entry-head"><strong>MSc Applied Geoinformatics</strong><span>2025 — Current</span></div>
+        <p>University of Salzburg, Austria.</p>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-entry-head"><strong>BSc Petroleum and Mining Engineering</strong><span>2012 — 2017</span></div>
+        <p>Shahjalal University of Science and Technology, Sylhet, Bangladesh. CGPA 3.06/4.00.
+          Thesis: Approximate analysis of underground coal gasification at Khalaspir coal field.</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Experience</h2>
+      <div class="cv-entry">
+        <div class="cv-entry-head"><strong>Research Intern, AIMS Lab</strong><span>Aug — Dec 2023</span></div>
+        <p>Assisted in ML research; Python programming, data preprocessing, and model
+          evaluation; literature reviews on AI and computer vision.</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Skills</h2>
+      <p>Python, C, Java, JavaScript, NumPy, Pandas, Scikit-learn, TensorFlow, Keras,
+        Matplotlib, Seaborn, Excel (advanced), Power BI, PowerPoint, Adobe Illustrator,
+        HTML, CSS, Bootstrap</p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Language</h2>
+      <p>IELTS — Overall Band 7.0 (Listening 7.5, Reading 7.5, Writing 6.5, Speaking 6.0), May 2025</p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Interests</h2>
+      <p>Long-distance cycling, meeting new people and cultures, cooking and exploring cuisines.</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
